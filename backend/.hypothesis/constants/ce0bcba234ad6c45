@@ -1,0 +1,4 @@
+# file: /Users/shreshthagrawal/Documents/KIRO/backend/errors.py
+# hypothesis_version: 6.151.9
+
+['*', 'ACCESS_DENIED', 'ANALYSIS_FAILED', 'CACHE_ERROR', 'Content-Type', 'GITHUB_RATE_LIMIT', 'INTERNAL_ERROR', 'INVALID_URL', 'POST, OPTIONS', 'REPO_NOT_FOUND', 'TIMEOUT', 'VALIDATION_ERROR', 'application/json', 'body', 'code', 'error', 'headers', 'message', 'status', 'statusCode']

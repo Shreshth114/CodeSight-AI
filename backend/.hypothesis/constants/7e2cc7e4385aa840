@@ -1,0 +1,4 @@
+# file: /Users/shreshthagrawal/Documents/KIRO/backend/bedrock_client.py
+# hypothesis_version: 6.151.9
+
+[0.3, 200, 2000, 'ANALYSIS_FAILED', 'AWS_DEFAULT_REGION', 'Code', 'Error', 'Message', 'No README available', 'ThrottlingException', 'Unknown Repository', '```', '```json', 'application/json', 'bedrock-runtime', 'body', 'completion', 'directory_tree', 'entry_point', 'execution_flow', 'folder_map', 'max_tokens', 'name', 'project_summary', 'prompt', 'readme_content', 'recommended_files', 'setup_instructions', 'tech_stack', 'temperature', 'tree', 'us-east-1']

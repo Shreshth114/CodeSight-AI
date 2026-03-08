@@ -1,0 +1,4 @@
+# file: /Users/shreshthagrawal/Documents/KIRO/backend/github_client.py
+# hypothesis_version: 6.151.9
+
+[200, 401, 403, 404, 429, 500, 502, 503, 504, 'ACCESS_DENIED', 'Accept', 'Authorization', 'CONNECTION_ERROR', 'CodeSight-AI', 'GET', 'GITHUB_API_ERROR', 'GITHUB_RATE_LIMIT', 'GITHUB_TOKEN', 'REPO_NOT_FOUND', 'REQUEST_ERROR', 'TIMEOUT', 'User-Agent', 'X-RateLimit-Reset', 'content', 'default_branch', 'description', 'http://', 'https://', 'language', 'main', 'name', 'rate limit', 'sha', 'tree', 'truncated', 'utf-8']

@@ -1,0 +1,16 @@
+{
+  "name": "codesight-ai-frontend",
+  "version": "1.0.0",
+  "description": "CodeSight AI Frontend - GitHub Repository Analysis Tool",
+  "scripts": {
+    "test": "jest",
+    "test:coverage": "jest --coverage"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0",
+    "@testing-library/dom": "^9.3.0",
+    "msw": "^2.0.0",
+    "fast-check": "^3.15.0"
+  }
+}

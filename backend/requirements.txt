@@ -1,0 +1,12 @@
+# AWS SDK
+boto3>=1.34.0
+
+# HTTP requests
+requests>=2.31.0
+
+# Testing
+pytest>=7.4.0
+hypothesis>=6.92.0
+moto>=4.2.0
+responses>=0.24.0
+pytest-cov>=4.1.0

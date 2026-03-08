@@ -1,0 +1,4 @@
+# file: /Users/shreshthagrawal/Documents/KIRO/backend/url_parser.py
+# hypothesis_version: 6.151.9
+
+['.git', '/', 'RepositoryURL', '^[a-zA-Z0-9._-]+$', 'github.com', 'http://', 'https://', 'www.github.com']
